@@ -26,7 +26,7 @@ jobs:
       - name: Fiyat çekme scriptini çalıştır
         run: python scraper.py
        - name: fiyatlar.json dosyasını güncelle
-        run: |
+    run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add fiyatlar.json
