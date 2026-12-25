@@ -1,34 +1,186 @@
 {
-  "guncellenme_tarihi": "2026-12-25T09:51:07.657696+00:00",
+  "guncellenme_tarihi": "2026-12-25",
   "para_birimi": "TRY",
   "filamentler": [
     {
       "marka": "Porima",
+      "seri": "PLA",
+      "fiyat_kg": 440,
+      "yogunluk": 1.24
+    },
+    {
+      "marka": "Porima",
       "seri": "PLA+",
-      "yogunluk": 1.24,
       "fiyat_kg": 480,
-      "durum": "varsayilan"
+      "yogunluk": 1.24
+    },
+    {
+      "marka": "Porima",
+      "seri": "PLA Silk / Matte",
+      "fiyat_kg": 540,
+      "yogunluk": 1.24
     },
     {
       "marka": "Porima",
       "seri": "PETG",
-      "yogunluk": 1.27,
       "fiyat_kg": 490,
-      "durum": "varsayilan"
+      "yogunluk": 1.27
+    },
+    {
+      "marka": "Porima",
+      "seri": "ABS",
+      "fiyat_kg": 510,
+      "yogunluk": 1.04
+    },
+    {
+      "marka": "Porima",
+      "seri": "ASA",
+      "fiyat_kg": 620,
+      "yogunluk": 1.07
+    },
+    {
+      "marka": "Porima",
+      "seri": "TPU 95A",
+      "fiyat_kg": 690,
+      "yogunluk": 1.21
+    },
+    {
+      "marka": "Porima",
+      "seri": "PA (Naylon)",
+      "fiyat_kg": 1150,
+      "yogunluk": 1.14
+    },
+    {
+      "marka": "Porima",
+      "seri": "PC (Polikarbonat)",
+      "fiyat_kg": 1100,
+      "yogunluk": 1.2
+    },
+    {
+      "marka": "Porima",
+      "seri": "PLA-CF",
+      "fiyat_kg": 850,
+      "yogunluk": 1.29
+    },
+    {
+      "marka": "Porima",
+      "seri": "PETG-CF",
+      "fiyat_kg": 920,
+      "yogunluk": 1.32
     },
     {
       "marka": "eSUN",
       "seri": "ePLA-SS / PLA+",
-      "yogunluk": 1.23,
       "fiyat_kg": 650,
-      "durum": "varsayilan"
+      "yogunluk": 1.23
+    },
+    {
+      "marka": "eSUN",
+      "seri": "ePLA-Matte",
+      "fiyat_kg": 690,
+      "yogunluk": 1.23
     },
     {
       "marka": "eSUN",
       "seri": "PETG",
-      "yogunluk": 1.27,
       "fiyat_kg": 680,
-      "durum": "varsayilan"
+      "yogunluk": 1.27
+    },
+    {
+      "marka": "eSUN",
+      "seri": "ABS+",
+      "fiyat_kg": 720,
+      "yogunluk": 1.04
+    },
+    {
+      "marka": "eSUN",
+      "seri": "eASA",
+      "fiyat_kg": 880,
+      "yogunluk": 1.07
+    },
+    {
+      "marka": "eSUN",
+      "seri": "eTPU-95A",
+      "fiyat_kg": 950,
+      "yogunluk": 1.21
+    },
+    {
+      "marka": "eSUN",
+      "seri": "ePA (Naylon)",
+      "fiyat_kg": 1650,
+      "yogunluk": 1.14
+    },
+    {
+      "marka": "eSUN",
+      "seri": "ePA-CF",
+      "fiyat_kg": 2150,
+      "yogunluk": 1.2
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "PLA Basic",
+      "fiyat_kg": 750,
+      "yogunluk": 1.26
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "PLA Matte",
+      "fiyat_kg": 790,
+      "yogunluk": 1.32
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "PETG HF / Basic",
+      "fiyat_kg": 780,
+      "yogunluk": 1.27
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "ABS",
+      "fiyat_kg": 820,
+      "yogunluk": 1.04
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "ASA",
+      "fiyat_kg": 1050,
+      "yogunluk": 1.07
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "TPU 95A HF",
+      "fiyat_kg": 1250,
+      "yogunluk": 1.21
+    },
+    {
+      "marka": "Bambu Lab",
+      "seri": "PAHT-CF",
+      "fiyat_kg": 2450,
+      "yogunluk": 1.18
+    },
+    {
+      "marka": "Creality",
+      "seri": "Hyper PLA",
+      "fiyat_kg": 620,
+      "yogunluk": 1.24
+    },
+    {
+      "marka": "Creality",
+      "seri": "CR-PETG",
+      "fiyat_kg": 600,
+      "yogunluk": 1.27
+    },
+    {
+      "marka": "Creality",
+      "seri": "CR-ABS",
+      "fiyat_kg": 650,
+      "yogunluk": 1.04
+    },
+    {
+      "marka": "Creality",
+      "seri": "CR-TPU",
+      "fiyat_kg": 850,
+      "yogunluk": 1.21
     }
   ]
 }
