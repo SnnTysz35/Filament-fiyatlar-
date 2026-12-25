@@ -1,0 +1,34 @@
+{
+  "guncellenme_tarihi": "2026-12-25T09:51:07.657696+00:00",
+  "para_birimi": "TRY",
+  "filamentler": [
+    {
+      "marka": "Porima",
+      "seri": "PLA+",
+      "yogunluk": 1.24,
+      "fiyat_kg": 480,
+      "durum": "varsayilan"
+    },
+    {
+      "marka": "Porima",
+      "seri": "PETG",
+      "yogunluk": 1.27,
+      "fiyat_kg": 490,
+      "durum": "varsayilan"
+    },
+    {
+      "marka": "eSUN",
+      "seri": "ePLA-SS / PLA+",
+      "yogunluk": 1.23,
+      "fiyat_kg": 650,
+      "durum": "varsayilan"
+    },
+    {
+      "marka": "eSUN",
+      "seri": "PETG",
+      "yogunluk": 1.27,
+      "fiyat_kg": 680,
+      "durum": "varsayilan"
+    }
+  ]
+}
