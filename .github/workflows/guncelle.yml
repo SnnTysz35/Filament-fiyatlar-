@@ -22,13 +22,16 @@ jobs:
 
       - name: Kütüphaneleri yükle
         run: pip install -r requirements.txt
-
-     - name: Fiyat çekme scriptini çalıştır
+        
+      - name: Fiyat çekme scriptini çalıştır
         run: python scraper.py
-     - name: fiyatlar.json dosyasını güncelle
+
+      - name: fiyatlar.json dosyasını güncelle
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add fiyatlar.json
           git diff --staged --quiet || git commit -m "Otomatik filament fiyat güncellemesi"
-          git push 
+          git push
+
+     
